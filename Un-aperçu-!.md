@@ -1,4 +1,4 @@
-# Aperçu du Système ![alt](url)
+# Aperçu du Système !
 
 Ce projet repose sur une architecture modulaire permettant de mesurer en continu plusieurs paramètres physiologiques du cycliste et de détecter les situations à risque. L’ensemble des capteurs est orchestré par une carte Arduino et les données sont traitées puis affichées via Node-RED.
 

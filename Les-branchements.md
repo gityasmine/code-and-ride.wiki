@@ -1,0 +1,1 @@
+image + schema simplifié + pin sous forme de tableau 

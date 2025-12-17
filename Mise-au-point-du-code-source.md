@@ -1,0 +1,1 @@
+petite mise au point du code source peut etre pour expliqué ce qu'on avait fait

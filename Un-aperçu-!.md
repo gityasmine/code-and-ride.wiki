@@ -50,17 +50,17 @@ Ce projet repose sur une architecture modulaire permettant de mesurer en continu
 
 ## 📦 Matériel requis
 
-| Composant              | Référence   | Quantité | Fonction |
-|------------------------|-------------|----------|----------|
-| Arduino Uno R4 WiFi    | ABX00087    | 1        | Microcontrôleur WiFi intégré |
-| SparkFun AD8232        | SEN-12650   | 1        | Capteur ECG |
-| Électrodes ECG         | -           | 3        | Connexion électrodes |
-| MAX30101 Oxymètre      | -           | 1        | Mesure rythme cardiaque |
-| MPU6050                | -           | 1        | Gyroscope + accéléromètre |
-| Grove GSR Sensor       | 101020052   | 1        | Mesure du stress |
-| Buzzer actif GT5220    | -           | 1        | Alerte sonore |
-| Breadboard 830 points  | -           | 1        | Support de prototypage |
-| Câbles Dupont M-M      | -           | 20       | Connexions sur breadboard |
-| Câbles Dupont M-F      | -           | 10       | Connexions capteurs |
+| Composant              | Fonction    |
+|------------------------|--------------------|
+| Arduino Uno R4 WiFi    | Microcontrôleur WiFi intégré |
+| SparkFun AD8232        | Capteur ECG |
+| Électrodes ECG         | Connexion électrodes |
+| MAX30101 Oxymètre      | Mesure rythme cardiaque |
+| MPU6050                | Gyroscope + accéléromètre |
+| Grove GSR Sensor       | Mesure du stress |
+| Buzzer actif GT5220    | Alerte sonore |
+| Breadboard 830 points  | Support de prototypage |
+| Câbles Dupont M-M      | Connexions sur breadboard |
+| Câbles Dupont M-F      | Connexions capteurs |
 
 ---

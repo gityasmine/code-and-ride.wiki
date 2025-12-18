@@ -37,7 +37,7 @@ Cette page centralise les ressources nécessaires pour préparer votre environne
 
 ### Microcontrôleur
 - **Arduino Uno R4 WiFi**  
-  Datasheet 👉 https://cdn.sparkfun.com/assets/e/3/c/f/5/ABX00087-datasheet.pdf
+  👉 https://cdn.sparkfun.com/assets/e/3/c/f/5/ABX00087-datasheet.pdf
 
 ### Connectique & support
 - Breadboard **830 points**  

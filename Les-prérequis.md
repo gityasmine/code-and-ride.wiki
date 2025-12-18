@@ -43,9 +43,6 @@ Cette page centralise les ressources nécessaires pour préparer votre environne
 - Breadboard **830 points**  
 - Câbles Dupont **M-M**  
 - Câbles Dupont **M-F**
-
-> 🎯 Objectif : comprendre le microcontrôleur et les connexions avant d’ajouter des capteurs.
-
 ---
 
 ## 3️⃣ Capteurs & modules — par ordre pédagogique

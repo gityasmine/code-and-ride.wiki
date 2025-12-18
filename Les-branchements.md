@@ -18,7 +18,7 @@ Avant toute manipulation :
 
 ## 🔷 Points d’attention par composant
 
-### 🖥️ Arduino Uno R4 WiFi
+### Arduino Uno R4 WiFi
 
 | Risque identifié | Conséquence | Prévention |
 |------------------|-------------|------------|
@@ -29,7 +29,7 @@ Avant toute manipulation :
 
 ---
 
-## 🏗️ Procédure de montage sécurisée
+## Procédure de montage sécurisée
 
 ### 1️⃣ Préparation
 - Vérifier l’état des composants  
@@ -37,8 +37,6 @@ Avant toute manipulation :
 - Sortir le multimètre  
 - Lire la documentation des capteurs  
 - Réaliser **un schéma de câblage** avant toute manipulation  
-
-📷 **[photo composants + breadboard]**
 
 ---
 
@@ -50,16 +48,12 @@ Avant toute manipulation :
 - Câbler les signaux en dernier
 - Photographier le montage
 
-📷 **[photo du câblage à blanc]**
-
 ---
 
 ### 3️⃣ Validation enseignant
 - Présenter le schéma + montage
 - Obtenir validation
 - Noter les corrections éventuelles
-
-📷 **[photo contrôle / validation]**
 
 ---
 
@@ -68,8 +62,6 @@ Avant toute manipulation :
 - Vérifier la LED Power
 - Ajouter les capteurs **un par un**
 - Tester entre chaque ajout
-
-📷 **[photo tests de fonctionnement]**
 
 ---
 
